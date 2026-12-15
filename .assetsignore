@@ -1,0 +1,9 @@
+# Files in this folder that are not part of the website.
+.assetsignore
+.gitignore
+CNAME
+README.md
+worker.js
+wrangler.jsonc
+design
+node_modules
