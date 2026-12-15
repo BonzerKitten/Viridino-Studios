@@ -7,3 +7,6 @@ worker.js
 wrangler.jsonc
 design
 node_modules
+.git
+.wrangler
+.github
